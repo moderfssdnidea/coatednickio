@@ -25,16 +25,32 @@ void max_of_two() {
     (void)m;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int cedar_thorn();
-extern "C" void prime_bridge();
-extern "C" void calm_summit();
+extern "C" void placid_boulder();
+extern "C" void lucid_fjord();
 
 int main() {
     shift_left();
     mod_cycle();
     midpoint_value();
     max_of_two();
-    prime_bridge();
-    calm_summit();
+    count_multiples();
+    min_of_two();
+    placid_boulder();
+    lucid_fjord();
     return cedar_thorn();
 }
